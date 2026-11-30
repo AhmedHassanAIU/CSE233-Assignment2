@@ -1,0 +1,18 @@
+1)
+
+1. we used system call to create a child from parent proecss and both continue 
+
+2.sleep 300& the & means run in backround else it will freeze terminal for 5min 
+jobs: to list jobs 
+
+3.ps AUX | GREP sleep where PS AUX list all in background and grep sleep filter only sleep process
+
+4.kill and resume proecess 
+
+5 we called from file1 function hello in file2  
+
+6.we compiled the program 
+
+2) the linker compined all files togther 
+
+3) the loader loads from disk to memmory
